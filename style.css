@@ -1,0 +1,89 @@
+h1{
+    background-color: rgb(129, 255, 3);
+    color:rgba(13, 107, 5, 0.603);
+    text-align: center;
+}
+body {
+    background-color: rgb(222, 250, 146);
+}
+
+img {
+    width: 600px;
+    height: 400px;
+    border: 11px double rgb(2, 131, 2);
+    margin: 20px;
+    object-fit: cover;
+}
+
+.last-img {
+    border-bottom: 10px double rgb(99, 248, 149);
+}
+
+.second-img {
+    border-top-left-radius: 550px 105px;
+}
+
+h2 {
+    color:green;
+    margin-left: 25px;
+}
+
+P {
+    color:rgb(8, 8, 199);
+}
+
+a{
+    color:rgb(1, 88, 1);
+    text-decoration: none;
+    font-style: italic;
+}
+
+.friend-names {
+    color:rgb(219, 124, 0);
+}
+
+.underlined {
+    text-decoration:underline ;
+}
+
+.my-day {
+    color:rgb(26, 125, 224);
+    list-style: circle;
+}
+
+.day-select {
+    font-weight: bold;
+    color:rgb(3, 70, 133);
+}
+
+.text-border {
+    border-top: 4px solid rgb(145, 211, 46);
+    border-left: 5px double orangered;
+    border-bottom: 3px dashed rgb(228, 72, 228);
+    border-right: 4px dotted rgb(214, 10, 10);
+}
+
+.p-big {
+    color:green;
+    font-weight: bold;
+}
+
+.dogs-img {
+    width: 300px;
+    height: 200px;
+    border: 9px double rgb(129, 192, 4);
+    vertical-align: middle;
+}
+
+.last-span {
+    color:rgb(2, 146, 79);
+}
+
+.last-li {
+    color:white;
+    background-color:rgb(1, 1, 204);
+}
+
+ol {
+    list-style-position: inside;
+}
